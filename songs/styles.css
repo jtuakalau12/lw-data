@@ -1,0 +1,1179 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  background: #edf3fa;
+  color: #11223a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1rem, 0.35vw + 0.92rem, 1.1875rem);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.site-top {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+
+.home-main {
+  width: min(44rem, calc(100% - 1.5rem));
+  margin: 1.5rem auto 2.5rem;
+  text-align: center;
+}
+
+.home-main h1 {
+  margin: 0 0 1.15rem;
+  color: #052258;
+  font-size: clamp(1.6rem, 2vw + 1.2rem, 2.1rem);
+}
+
+.live-home {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 1.1rem 0 0;
+}
+
+.live-home-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: 6px;
+  background: #18447c;
+  color: #fff;
+  font: 700 1rem/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.live-home-button:hover,
+.live-home-button:focus-visible {
+  outline: 2px solid #052258;
+  outline-offset: 2px;
+}
+
+.home-cards {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.4rem;
+  text-align: left;
+}
+
+.home-card {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 1.05rem 1.1rem 1.15rem;
+  border: 1px solid #c5d4e8;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.home-kicker {
+  margin: 0 0 0.3rem;
+  color: #18447c;
+  font: 700 0.8rem/1.2 system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.home-card h2 {
+  margin: 0 0 0.4rem;
+  border: 0;
+  padding: 0;
+  color: #052258;
+  font-size: 1.35rem;
+}
+
+.home-card p {
+  margin: 0;
+  color: #4b5d78;
+}
+
+.home-card-quiet {
+  padding: 0;
+}
+
+.home-card-link {
+  display: grid;
+  gap: 0.3rem;
+  min-height: 0;
+  padding: 1.05rem 1.1rem 1.15rem;
+  border-radius: 14px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+}
+
+.home-card-link h2 {
+  color: #18447c;
+}
+
+.home-card-link:hover,
+.home-card-link:focus-visible {
+  outline: 2px solid #052258;
+  outline-offset: 2px;
+}
+
+.home-card-fasting {
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #0a316b;
+  background: #052258;
+  box-shadow: 0 12px 32px #05225828;
+}
+
+.home-fasting-link {
+  display: grid;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+}
+
+.home-fasting-link:hover .home-fasting-banner,
+.home-fasting-link:focus-visible .home-fasting-banner {
+  filter: brightness(1.06);
+}
+
+.home-fasting-link:hover,
+.home-fasting-link:focus-visible {
+  outline: 2px solid #ffdf91;
+  outline-offset: 3px;
+}
+
+.home-fasting-banner {
+  aspect-ratio: 1600 / 533;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-poster-banner {
+  aspect-ratio: 1055 / 720;
+  object-position: top;
+}
+
+.home-uike-hero {
+  aspect-ratio: 1055 / 620;
+  object-position: top;
+}
+
+.home-sunday-hero {
+  aspect-ratio: 1368 / 1149;
+  object-fit: contain;
+  object-position: center;
+}
+
+.flyer {
+  width: min(42rem, 100%);
+  background: #041a45;
+}
+
+.sunday-copy {
+  padding: 1.35rem 1.25rem 0;
+  background: #f7f1e4;
+  color: #052258;
+  text-align: center;
+}
+
+.sunday-kicker {
+  margin: 0 0 0.75rem;
+  color: #18447c;
+  font: 700 0.82rem/1.35 system-ui, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sunday-details {
+  display: grid;
+  gap: 0.45rem;
+  margin: 1.25rem -1.25rem 0;
+  padding: 0.95rem 1rem 1.1rem;
+  list-style: none;
+  background: #052258;
+  color: #fff;
+}
+
+.sunday-details li {
+  margin: 0;
+  color: #fff;
+  font: 700 1.02rem/1.4 system-ui, sans-serif;
+}
+
+.home-fasting-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  padding: 0.95rem 1.15rem 1.05rem;
+  background: linear-gradient(180deg, #041a45 0%, #052258 100%);
+}
+
+.home-fasting-copy {
+  min-width: min(100%, 14rem);
+}
+
+.home-card-fasting .home-kicker {
+  margin: 0 0 0.2rem;
+  color: #ffdf91;
+}
+
+.home-card-fasting h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.25rem, 1.2vw + 1rem, 1.55rem);
+}
+
+.home-fasting-cta {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  padding: 0.55rem 0.95rem;
+  border-radius: 10px;
+  background: #ffdf91;
+  color: #052258;
+  font: 700 0.92rem/1.2 system-ui, sans-serif;
+}
+
+.home-fasting-link:hover .home-fasting-cta,
+.home-fasting-link:focus-visible .home-fasting-cta {
+  background: #fff;
+}
+
+.home-thumbs .home-card-fasting {
+  box-shadow: 0 8px 20px #05225822;
+}
+
+.home-thumbs .home-fasting-link {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.home-thumbs .home-fasting-banner,
+.home-thumbs .home-uike-hero {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  object-fit: cover;
+}
+
+.home-thumbs .home-fasting-banner {
+  aspect-ratio: 1600 / 533;
+  object-position: left center;
+}
+
+.home-thumbs .home-uike-hero {
+  aspect-ratio: 1055 / 620;
+  object-position: top;
+}
+
+.home-thumbs .home-sunday-hero {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 1368 / 1149;
+  object-fit: contain;
+  object-position: center;
+}
+
+.home-thumbs .home-fasting-body {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 0.75rem;
+  padding: 0.7rem 0.85rem 0.8rem;
+}
+
+.home-thumbs .home-card-fasting h2 {
+  font-size: 1.12rem;
+}
+
+.home-thumbs .home-fasting-cta {
+  padding: 0.4rem 0.7rem;
+  font-size: 0.82rem;
+}
+
+.faith-main {
+  width: min(44rem, calc(100% - 1.5rem));
+  margin: 1.5rem auto 2.5rem;
+  text-align: center;
+}
+
+.faith-logo {
+  width: 6rem;
+  height: 6rem;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.faith-main h1 {
+  margin: 0 0 0.4rem;
+  color: #052258;
+  font-size: clamp(1.6rem, 2vw + 1.2rem, 2.1rem);
+}
+
+.faith-church {
+  margin: 0 0 1rem;
+  color: #18447c;
+  font: 700 0.95rem/1.35 system-ui, sans-serif;
+}
+
+.faith-lead {
+  margin: 0 auto 1.4rem;
+  max-width: 38rem;
+  text-align: left;
+  color: #11223a;
+}
+
+.faith-articles {
+  display: grid;
+  gap: 0.75rem;
+  text-align: left;
+}
+
+.faith-articles article {
+  width: 100%;
+  margin: 0;
+  padding: 1.05rem 1.1rem 1.15rem;
+  border: 1px solid #c5d4e8;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: none;
+}
+
+.faith-articles h2 {
+  margin: 0 0 0.45rem;
+  border: 0;
+  padding: 0;
+  color: #052258;
+  font-size: 1.2rem;
+}
+
+.faith-articles p {
+  margin: 0;
+  color: #11223a;
+}
+
+.faith-articles .faith-scripture,
+.faith-declaration .faith-scripture {
+  margin-top: 0.55rem;
+  font: 700 0.88rem/1.35 system-ui, sans-serif;
+}
+
+.faith-articles .faith-scripture {
+  color: #18447c;
+}
+
+.faith-declaration,
+.faith-foundation {
+  margin-top: 0.9rem;
+  padding: 1.15rem 1.15rem 1.25rem;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.faith-declaration {
+  background: #052258;
+  color: #f4f7fb;
+}
+
+.faith-declaration h2,
+.faith-foundation h2 {
+  margin: 0 0 0.65rem;
+  border: 0;
+  padding: 0;
+  font-size: 1.2rem;
+}
+
+.faith-declaration h2 {
+  color: #ffdf91;
+}
+
+.faith-declaration blockquote {
+  margin: 0;
+}
+
+.faith-declaration blockquote p {
+  margin: 0;
+  color: #f4f7fb;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.faith-declaration .faith-scripture {
+  color: #ffdf91;
+}
+
+.faith-foundation {
+  border: 1px solid #e8d4a4;
+  background: #fff8e8;
+}
+
+.faith-foundation h2 {
+  color: #052258;
+}
+
+.faith-foundation p {
+  margin: 0;
+  color: #052258;
+  font: 700 0.95rem/1.45 system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+
+.faith-foundation p span {
+  white-space: nowrap;
+}
+
+.install-panel {
+  display: none;
+}
+
+.install-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0.75rem;
+  background: #0a316b;
+  border-bottom: 1px solid #18447c;
+}
+
+.install-go {
+  min-height: 2.4rem;
+  padding: 0.45rem 0.95rem;
+  background: #ffdf91;
+  color: #052258;
+}
+
+nav {
+  background: #052258;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.5rem;
+  padding: 0.6rem 0.75rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-logo {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.nav-logo-link {
+  display: flex;
+  padding: 0;
+  min-height: 0;
+  background: none;
+}
+
+nav a[aria-current="page"],
+.fasting-langs a[aria-current="page"] {
+  background: #ffdf91;
+  color: #052258;
+}
+
+.fasting-langs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0.85rem auto 0;
+  padding: 0 0.75rem;
+}
+
+.fasting-langs a {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.7rem 1.1rem;
+  border-radius: 6px;
+  background: #18447c;
+  color: #fff;
+  font: 700 0.95rem/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.fasting-langs a:hover,
+.fasting-langs a:focus-visible {
+  outline: 2px solid #052258;
+  outline-offset: 1px;
+}
+
+.songs-main {
+  width: min(44rem, calc(100% - 1.5rem));
+  margin: 1.5rem auto 2rem;
+}
+
+.songs-catalog {
+  padding: 1.5rem 0 2rem;
+  text-align: center;
+}
+
+.songs-main h1 {
+  margin: 0 0 0.35rem;
+  border-bottom: none;
+  padding-bottom: 0;
+  color: #052258;
+  font-size: clamp(1.6rem, 2vw + 1.2rem, 2.1rem);
+}
+
+.songs-kicker {
+  margin: 0 0 0.7rem;
+  font: 700 0.82rem/1.3 system-ui, sans-serif;
+  letter-spacing: 0.06em;
+  color: #18447c;
+}
+
+.songs-lead {
+  margin: 0 auto 0.7rem;
+  max-width: 32rem;
+  font-size: 1.05rem;
+}
+
+.songs-submit {
+  margin: 0 auto 1.25rem;
+  max-width: 32rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #18447c;
+}
+
+.songs-folders {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 0.9rem 0.85rem 1rem;
+  background: #fff8e8;
+  border: 1px solid #e8d4a4;
+  border-radius: 14px;
+}
+
+.songs-catalog .songs-folders a {
+  min-width: 2.6rem;
+  min-height: 2.6rem;
+  padding: 0.35rem 0.55rem;
+  background: #fff;
+  color: #052258;
+  border: 1px solid #e8d4a4;
+  font: 700 0.92rem/1 system-ui, sans-serif;
+}
+
+.songs-catalog .songs-folders a:hover,
+.songs-catalog .songs-folders a:focus-visible {
+  background: #ffdf91;
+  color: #052258;
+  outline: 2px solid #052258;
+  outline-offset: 1px;
+}
+
+.songs-list {
+  margin-top: 0.5rem;
+  text-align: left;
+  background: white;
+  border-radius: 12px;
+  padding: 1rem 1.15rem 1.3rem;
+  box-shadow: 0 4px 24px #06245218;
+}
+
+.songs-list h2 {
+  margin: 0.35rem 0 0.15rem;
+  border-bottom: none;
+  padding-bottom: 0;
+  color: #052258;
+}
+
+.songs-count {
+  margin: 0 0 0.7rem;
+  font: 600 0.92rem/1.3 system-ui, sans-serif;
+  color: #18447c;
+}
+
+.songs-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.songs-list li {
+  padding: 0.45rem 0;
+  border-top: 1px solid #d7e2ef;
+  font-size: 1.02rem;
+}
+
+.songs-list a {
+  min-height: 2.5rem;
+}
+
+.songs-list [data-back] {
+  display: inline-flex;
+  font: 700 0.9rem/1.2 system-ui, sans-serif;
+  color: #18447c;
+  text-decoration: none;
+}
+
+.songs-list [data-back]:hover,
+.songs-list [data-back]:focus-visible {
+  text-decoration: underline;
+  outline: 2px solid #052258;
+  outline-offset: 2px;
+}
+
+.songs-search {
+  display: block;
+  width: min(28rem, 100%);
+  margin: 0 auto 1.15rem;
+  text-align: left;
+}
+
+.songs-search input {
+  width: 100%;
+  border: 1px solid #9bb3d0;
+  border-radius: 8px;
+  padding: 0.7rem 0.85rem;
+  font: 500 1rem/1.3 system-ui, sans-serif;
+  color: #052258;
+  background: white;
+}
+
+.songs-list a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.55rem 0.15rem;
+  color: #052258;
+  background: none;
+  font: 600 1.02rem/1.3 Georgia, "Times New Roman", serif;
+  text-decoration: none;
+  text-align: left;
+}
+
+.songs-list a:hover,
+.songs-list a:focus-visible {
+  color: #18447c;
+  text-decoration: underline;
+  outline: none;
+}
+
+.songs-folder-tag {
+  flex: 0 0 auto;
+  font: 700 0.78rem/1.2 system-ui, sans-serif;
+  color: #18447c;
+}
+
+.songs-stage {
+  min-height: calc(100dvh - 4.5rem);
+  padding: 0.85rem 1rem 1.4rem;
+  background: #052258;
+  color: white;
+}
+
+.songs-stage-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem 0.8rem;
+  width: min(52rem, 100%);
+  margin: 0 auto 0.35rem;
+}
+
+.songs-stage-bar a {
+  display: inline-flex;
+  font: 700 0.9rem/1.2 system-ui, sans-serif;
+  color: #ffdf91;
+  text-decoration: none;
+}
+
+.songs-stage-bar a:hover,
+.songs-stage-bar a:focus-visible {
+  text-decoration: underline;
+  outline: 2px solid #ffdf91;
+  outline-offset: 2px;
+}
+
+.songs-stage-kicker,
+.songs-stage-count {
+  margin: 0;
+  font: 700 0.82rem/1.2 system-ui, sans-serif;
+  letter-spacing: 0.05em;
+  color: #ffdf91;
+}
+
+.songs-stage-title {
+  width: min(52rem, 100%);
+  margin: 0 auto 0.6rem;
+  border: none;
+  padding: 0;
+  color: #ffdf91;
+  text-align: center;
+  font-size: clamp(1.05rem, 1.4vw + 0.85rem, 1.45rem);
+}
+
+.songs-stage-board {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(52rem, 100%);
+  min-height: min(52dvh, 30rem);
+  margin: 0 auto;
+  padding: 1.5rem 3.4rem;
+  background: #041a45;
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 1px #18447c;
+}
+
+.songs-stage-lyrics {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  max-width: 100%;
+  color: #fff;
+  text-align: center;
+  font-size: clamp(1.35rem, 2.6vw + 0.7rem, 2.45rem);
+  line-height: 1.38;
+  white-space: pre-wrap;
+}
+
+.songs-stage-hit {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  bottom: 0;
+  width: 22%;
+  padding: 0;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: transparent;
+}
+
+.songs-stage-hit:hover,
+.songs-stage-hit:focus-visible {
+  outline: none;
+  background: #ffffff08;
+}
+
+.songs-stage-hit:disabled {
+  display: none;
+}
+
+.songs-stage-hit-prev {
+  left: 0;
+}
+
+.songs-stage-hit-next {
+  right: 0;
+}
+
+.songs-stage-nav {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  width: min(52rem, 100%);
+  margin: 0.9rem auto 0;
+  padding: 0.55rem 0 0.35rem;
+  background: linear-gradient(#05225800, #052258 40%);
+}
+
+.songs-stage-nav button {
+  min-width: 8.5rem;
+  background: #18447c;
+}
+
+.songs-stage-nav button:disabled {
+  opacity: 0.45;
+}
+
+body.is-presenting {
+  background: #052258;
+}
+
+button,
+nav a {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 0.95rem;
+  min-height: 2.75rem;
+  font: 700 0.95rem/1.2 system-ui, sans-serif;
+  color: white;
+  background: #18447c;
+  text-decoration: none;
+}
+
+button:hover,
+button:focus-visible,
+nav a:hover,
+nav a:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 1px;
+}
+
+article {
+  background: white;
+  width: min(970px, 100%);
+  margin: 1.25rem auto;
+  box-shadow: 0 4px 24px #06245218;
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.refs {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  background: #ffedc6;
+  margin: 1.5% 3% 0;
+  padding: 0.6rem 0.7rem;
+  gap: 0.3rem 0.9rem;
+  color: #052258;
+}
+
+.refs b {
+  font-size: 0.95em;
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 6%;
+  padding: 2.5% 3% 3%;
+  min-width: 0;
+}
+
+.cols > div {
+  min-width: 0;
+}
+
+.cols > div:first-child {
+  border-right: 2px solid #dfa537;
+  padding-right: 0;
+}
+
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+h2,
+h3,
+strong,
+li::marker {
+  color: #052258;
+}
+
+h2 {
+  line-height: 1.2;
+  font-size: clamp(1.25rem, 1.2vw + 1.05rem, 1.6em);
+  border-bottom: 2px solid #dfa537;
+  padding-bottom: 7px;
+  margin: 1.4rem 0 0.6rem;
+}
+
+h2:first-child {
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 1.05em;
+  margin-top: 0.75rem;
+  line-height: 1.25;
+}
+
+ul {
+  padding-left: 1.15em;
+}
+
+li,
+p {
+  margin-top: 0.3rem;
+}
+
+footer {
+  background: #052258;
+  color: white;
+  padding: clamp(1rem, 3vw, 1.75rem);
+}
+
+footer h2 {
+  color: white;
+  border: 0;
+  padding: 0;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.install-prompt {
+  width: min(24rem, calc(100vw - 2rem));
+  max-width: 100%;
+  max-height: min(90vh, 36rem);
+  overflow: auto;
+  border: none;
+  border-radius: 14px;
+  padding: 1.25rem 1.2rem 1.1rem;
+  background: #052258;
+  color: #f4f7fb;
+  font: 500 1rem/1.4 system-ui, sans-serif;
+  box-shadow: 0 12px 40px rgba(5, 34, 88, 0.45);
+}
+
+.install-prompt::backdrop {
+  background: rgba(5, 34, 88, 0.72);
+}
+
+.install-prompt.is-open {
+  display: block;
+  position: fixed;
+  z-index: 8;
+  inset: auto 1rem 1.5rem;
+  margin: 0 auto;
+}
+
+.install-prompt-logo {
+  display: block;
+  width: 4.5rem;
+  height: 4.5rem;
+  margin: 0 auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.install-prompt h2 {
+  margin: 0.7rem 0 0.45rem;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  color: #ffdf91;
+  text-align: center;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.install-prompt p {
+  margin: 0;
+}
+
+.install-prompt-steps {
+  margin: 0.55rem 0 0;
+  padding-left: 1.35rem;
+  color: #f4f7fb;
+}
+
+.install-prompt-steps li::marker {
+  color: #ffdf91;
+}
+
+.install-prompt-go,
+.install-prompt-skip {
+  width: 100%;
+  margin-top: 0.65rem;
+}
+
+.install-prompt-go {
+  background: #ffdf91;
+  color: #052258;
+}
+
+.install-prompt-skip {
+  background: transparent;
+  border: 1px solid #9bb4d4;
+  color: #d5e4f5;
+  margin-top: 0.4rem;
+}
+
+@media (min-width: 901px) {
+  .install-bar {
+    padding: 0.4rem 0.9rem;
+  }
+
+  .install-panel {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.85rem 1.4rem;
+    padding: 0.85rem 1rem 1rem;
+    background: #0a316b;
+    color: #f4f7fb;
+    font: 500 0.95rem/1.4 system-ui, sans-serif;
+    border-bottom: 1px solid #18447c;
+  }
+
+  .install-panel[hidden],
+  .install-qr[hidden] {
+    display: none !important;
+  }
+
+  .install-steps {
+    margin: 0;
+    max-width: 36rem;
+  }
+
+  .install-close {
+    background: transparent;
+    border: 1px solid #ffdf91;
+    color: #ffdf91;
+  }
+
+  .install-qr {
+    background: white;
+    padding: 0.5rem;
+    border-radius: 8px;
+    color: #052258;
+    text-align: center;
+  }
+
+  .install-qr svg {
+    display: block;
+    width: 148px;
+    height: 148px;
+    margin: 0 auto;
+  }
+
+  .install-qr-url {
+    margin: 0.35rem 0 0;
+    font-size: 0.72rem;
+    overflow-wrap: anywhere;
+    max-width: 11rem;
+  }
+}
+
+@media (max-width: 900px) {
+  article {
+    margin: 0 auto 1rem;
+    box-shadow: none;
+  }
+
+  .cols {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 1.15rem 1.1rem 1.4rem;
+  }
+
+  .cols > div:first-child {
+    border: none;
+    padding: 0;
+  }
+
+  .cols > div + div {
+    padding-top: 1.25rem;
+  }
+
+  .refs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: 0.92em;
+    margin: 0.85rem 1.1rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    padding: 0.5rem 0.55rem;
+    gap: 0.35rem;
+  }
+
+  button,
+  nav a {
+    flex: 1 1 auto;
+    padding: 0.65rem 0.7rem;
+    font-size: 0.88rem;
+  }
+
+  .nav-logo-link {
+    flex: 0 0 auto;
+    padding: 0;
+  }
+
+  .songs-catalog .songs-folders a {
+    flex: 0 0 auto;
+  }
+
+  .songs-stage-board {
+    min-height: min(58dvh, 28rem);
+    padding: 1.1rem 1rem 1.3rem;
+  }
+
+  .songs-stage-lyrics {
+    font-size: clamp(1.2rem, 4.2vw + 0.4rem, 1.8rem);
+  }
+
+  .songs-stage-hit {
+    width: 22%;
+  }
+
+  .refs {
+    grid-template-columns: 1fr;
+    text-align: center;
+    margin-inline: 0.85rem;
+  }
+
+  .cols {
+    padding: 0.95rem 0.9rem 1.2rem;
+  }
+
+  footer {
+    padding: 1rem 0.9rem 1.2rem;
+  }
+}
+
