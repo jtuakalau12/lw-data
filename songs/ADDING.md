@@ -1,8 +1,8 @@
-# Adding a song to the chart
+# Adding a song
 
-This repository is the song library. A text does not appear on Songs until someone reviews it and writes it into `lyrics.json`, then commits to `main`.
+Each song is a **plain text file** in `library/<folder>/`. The volunteer does not edit `songs/lyrics.json` by hand.
 
-Inbound SMS is forwarded to **livingwatertaog@gmail.com**. Check that inbox, review the lyrics, then paste into `lyrics.json`.
+Inbound SMS is forwarded to **livingwatertaog@gmail.com**. Review it, then add a text file and rebuild the catalog.
 
 Do not put the inbound number, vendor logins, or allowlisted phone numbers in this repository. There is no public 04xx yet — do not invent one, and do not list a number on the Songs page.
 
@@ -28,26 +28,52 @@ Second slide line
 
 Hymns can start with `HIMI` in the title (they go in the `zHIMI` folder).
 
+## File layout
+
+```
+library/
+  A/above-all.txt
+  B/be-glorified.txt
+  UV/victory-is-mine.txt
+  zHIMI/himi-360.txt
+```
+
+Folder names match the first letter of the title (`A`–`Z`). Titles starting with U or V go in `UV`. Hymns go in `zHIMI`.
+
 ## What the volunteer does
 
 1. Open **livingwatertaog@gmail.com**. Ignore anything that did not come from an allowlisted worship-team number.
-2. Read the lyrics. Fix spelling, slide breaks, and duplicate titles.
-3. Open `songs/lyrics.json`.
-4. Put the song in the folder that matches the first letter of the title (`A`–`Y`, `UV` for U/V). Hymns go in `zHIMI`.
-5. Add an object next to the other songs in that folder, title in ALL CAPS:
+2. Read the lyrics. Fix spelling, slide breaks, and duplicate titles. Title in ALL CAPS.
+3. Create `library/<folder>/<slug>.txt`. The slug is the title in lowercase with hyphens (`ABOVE ALL` → `above-all.txt`). GitHub: **Add file** in that folder.
+4. Paste the SMS layout (title on the first line, blank line between slides). If a slide itself needs a blank line, put `---` on its own line between slides instead:
 
-```json
-{
-  "title": "SONG TITLE",
-  "slides": [
-    "First slide line\nFirst slide line",
-    "Second slide line\nSecond slide line"
-  ]
-}
+```
+SONG TITLE
+
+First slide line
+First slide line
+
+---
+
+Second slide line
+Second slide line
 ```
 
-6. Keep valid JSON (comma after the previous song).
-7. Commit to `main`. GitHub Pages publishes the chart. Installed phones may need a refresh if they still show the old list.
+5. Rebuild the public catalog (this writes `songs/lyrics.json`):
+
+```bash
+node scripts/add-song.mjs library/A/above-all.txt
+```
+
+Or, if you already saved the file in `library/`:
+
+```bash
+node scripts/build-catalog.mjs
+```
+
+6. Commit the new `.txt` file **and** the updated `songs/lyrics.json` (and `songs/catalog.json` if it changed). GitHub Pages publishes the chart. Installed phones may need a refresh if they still show the old list.
+
+`node scripts/add-song.mjs --folder zHIMI himi.txt` puts a hymn in `zHIMI` even if the title does not start with `HIMI`.
 
 ## Inbox setup (outside this repo)
 

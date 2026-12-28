@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jtuakalau12.github.io/taogint-song-lyrics/songs/catalog.schema.json",
+  "title": "taogint.songs.v1",
+  "type": "object",
+  "required": ["title", "folders"],
+  "properties": {
+    "schema": {
+      "const": "taogint.songs.v1"
+    },
+    "title": {
+      "type": "string"
+    },
+    "folders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "songs"],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "songs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["title", "slides"],
+              "additionalProperties": true,
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "slides": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "description": "One projector slide. Use \\n between lines on the same slide."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
