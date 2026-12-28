@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta
+      name="description"
+      content="LIVING WATER TAOG SONGS — catalog of songs and hymns."
+    >
+    <title>Songs | Living Water TAOG</title>
+    <meta name="theme-color" content="#052258">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="songs.js" defer></script>
+  </head>
+  <body class="songs-body">
+    <header class="site-top">
+      <nav aria-label="Library">
+        <a class="nav-logo-link" href="./">
+          <img class="nav-logo" src="logo.webp" width="36" height="36" alt="Living Water Church logo">
+        </a>
+        <a href="./" aria-current="page">Songs</a>
+      </nav>
+    </header>
+    <main class="songs-main songs-catalog" data-catalog>
+      <h1>Songs &amp; Hymns</h1>
+      <p class="songs-kicker">LIVING WATER TAOG SONGS</p>
+      <p class="songs-lead">Choose a folder, then a song. Lyrics open as slides you can read here.</p>
+      <p class="songs-submit">
+        Worship team: from an approved church number, you can text a song to be added.
+        Put the <strong>title on the first line</strong>, then the lyrics, with a blank line between slides.
+        Someone reviews it before it appears here. Ask the songs volunteer for the number — it is not listed on this page.
+      </p>
+      <label class="songs-search">
+        <span class="sr">Search songs</span>
+        <input type="search" data-search autocomplete="off" placeholder="Search a song or hymn">
+      </label>
+      <nav class="songs-folders" data-folders aria-label="Song folders"></nav>
+      <section class="songs-list" data-list hidden>
+        <p>
+          <a href="./" data-back>All folders</a>
+        </p>
+        <h2 data-folder-title></h2>
+        <p class="songs-count" data-count></p>
+        <ul data-song-list></ul>
+      </section>
+    </main>
+    <section class="songs-stage" data-stage hidden>
+      <div class="songs-stage-bar">
+        <a href="./" data-stage-back>Back</a>
+        <p class="songs-stage-kicker" data-stage-folder></p>
+        <p class="songs-stage-count" data-stage-count></p>
+      </div>
+      <h2 class="songs-stage-title" data-stage-title></h2>
+      <div class="songs-stage-board" data-board>
+        <button type="button" class="songs-stage-hit songs-stage-hit-prev" data-prev aria-label="Previous slide"></button>
+        <p class="songs-stage-lyrics" data-lyrics></p>
+        <button type="button" class="songs-stage-hit songs-stage-hit-next" data-next aria-label="Next slide"></button>
+      </div>
+      <div class="songs-stage-nav">
+        <button type="button" data-prev-btn>Previous</button>
+        <button type="button" data-next-btn>Next</button>
+      </div>
+    </section>
+  </body>
+</html>
