@@ -34,7 +34,7 @@ Hymns can start with `HIMI` in the title (they go in the `zHIMI` folder).
 2. Read the lyrics. Fix spelling, slide breaks, and duplicate titles.
 3. Open `songs/lyrics.json`.
 4. Put the song in the folder that matches the first letter of the title (`A`–`Y`, `UV` for U/V). Hymns go in `zHIMI`.
-5. Add an object next to the other songs in that folder, title in ALL CAPS:
+5. Add an object next to the other songs in that folder, title in ALL CAPS. Prefer a plain apostrophe (`'`) in titles and lyrics:
 
 ```json
 {
@@ -47,7 +47,15 @@ Hymns can start with `HIMI` in the title (they go in the `zHIMI` folder).
 ```
 
 6. Keep valid JSON (comma after the previous song).
-7. Commit to `main`. GitHub Pages publishes the chart. Installed phones may need a refresh if they still show the old list.
+7. From the repository root, clean and check the catalog:
+
+```bash
+python3 scripts/clean_songs.py
+python3 scripts/check_songs.py
+```
+
+`clean_songs.py` rewrites `songs/lyrics.json`: straight quotes, ALL CAPS titles, no PowerPoint leftovers, songs in the matching folder, and duplicate copies merged. `check_songs.py` must print `ok` before you commit.
+8. Commit to `main`. GitHub Pages publishes the chart. Installed phones may need a refresh if they still show the old list.
 
 ## Inbox setup (outside this repo)
 
