@@ -424,6 +424,9 @@ def clean_catalog(catalog: dict) -> tuple[dict, dict]:
         folders.append({"name": name, "songs": items})
 
     cleaned = {"title": CATALOG_TITLE, "folders": folders}
+    schema = catalog.get("schema") if isinstance(catalog, dict) else None
+    if schema:
+        cleaned = {"schema": schema, "title": CATALOG_TITLE, "folders": folders}
     report["output_songs"] = sum(len(folder["songs"]) for folder in folders)
     return cleaned, report
 
