@@ -21,7 +21,16 @@ Both catalog URLs send `Access-Control-Allow-Origin: *`.
 
 1. Save lyrics as `library/<folder>/<slug>.txt` (title on the first line, blank line or `---` between slides).
 2. Run `node scripts/build-catalog.mjs` (or `node scripts/add-song.mjs path/to/song.txt`).
-3. Commit the text file and the generated `songs/lyrics.json`.
+3. Clean and check the catalog, then rebuild the text files if cleaning changed anything:
+
+```bash
+python3 scripts/clean_songs.py
+node scripts/build-catalog.mjs --from-json
+node scripts/build-catalog.mjs
+python3 scripts/check_songs.py
+```
+
+4. Commit the text files and the generated `songs/lyrics.json`.
 
 Details: [`songs/ADDING.md`](songs/ADDING.md). New lyrics are reviewed in **livingwatertaog@gmail.com**.
 

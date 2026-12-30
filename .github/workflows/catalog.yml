@@ -22,5 +22,7 @@ jobs:
         run: node scripts/build-catalog.mjs
       - name: Check lyrics.json matches library
         run: node scripts/build-catalog.mjs --check
+      - name: Check cleaned catalog
+        run: python3 scripts/check_songs.py
       - name: Fail if generated files were not committed
         run: git diff --exit-code -- songs/lyrics.json songs/catalog.json

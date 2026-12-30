@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync, mkdirSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, mkdirSync, writeFileSync, unlinkSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 export const SCHEMA = "taogint.songs.v1";
@@ -211,13 +211,36 @@ export function writeJson(path, data) {
 
 export function writeLibrary(rootDir, catalog) {
   const libraryDir = join(rootDir, LIBRARY_DIR);
+  const keep = new Set();
   for (const folder of catalog.folders || []) {
     const used = new Set();
     const dir = join(libraryDir, folder.name);
     mkdirSync(dir, { recursive: true });
     for (const song of folder.songs || []) {
       const slug = uniqueSlug(song.title, used);
-      writeFileSync(join(dir, `${slug}.txt`), serializeSongText(song));
+      const file = `${slug}.txt`;
+      keep.add(`${folder.name}/${file}`);
+      writeFileSync(join(dir, file), serializeSongText(song));
+    }
+  }
+  let entries = [];
+  try {
+    entries = readdirSync(libraryDir, { withFileTypes: true });
+  } catch {
+    return;
+  }
+  for (const folder of entries) {
+    if (!folder.isDirectory() || folder.name.startsWith("_") || folder.name.startsWith(".")) {
+      continue;
+    }
+    const dir = join(libraryDir, folder.name);
+    for (const file of readdirSync(dir, { withFileTypes: true })) {
+      if (!file.isFile() || !file.name.endsWith(".txt") || file.name.startsWith("_")) {
+        continue;
+      }
+      if (!keep.has(`${folder.name}/${file.name}`)) {
+        unlinkSync(join(dir, file.name));
+      }
     }
   }
 }

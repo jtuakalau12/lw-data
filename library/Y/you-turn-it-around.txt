@@ -1,12 +1,4 @@
-You Turn It Around
-
----
-
-Edit Master text styles
-Second level
-Third level
-Fourth level
-Fifth level
+YOU TURN IT AROUND
 
 ---
 
@@ -17,7 +9,7 @@ And I will bless your holy name
 
 ---
 
-You turned it around, you turned it around 
+You turned it around, you turned it around
 (x3)
 I said yes Lord, yes Lord, you turned it around
 

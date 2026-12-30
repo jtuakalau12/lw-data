@@ -2,14 +2,6 @@
 
 ---
 
-Edit Master text styles
-Second level
-Third level
-Fourth level
-Fifth level
-
----
-
 'E 'Otua tataki au
 Fakaulo 'ae maama 'i hoku loto
 Pea ngaohi au koe fetu'u ngingila

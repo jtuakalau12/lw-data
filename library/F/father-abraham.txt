@@ -30,7 +30,7 @@ Father Abraham has many sons
 Has many sons has Father Abraham
 I am one of them and so are you
 So lets just praise the lord
-Right arm, Left arm, Right leg, 
+Right arm, Left arm, Right leg,
 Left leg
 
 ---
@@ -39,7 +39,7 @@ Father Abraham has many sons
 Has many sons has Father Abraham
 I am one of them and so are you
 So lets just praise the lord
-Right arm, Left arm, Right leg, 
+Right arm, Left arm, Right leg,
 Left leg, Nod your head
 
 ---
@@ -48,8 +48,8 @@ Father Abraham has many sons
 Has many sons has Father Abraham
 I am one of them and so are you
 So lets just praise the lord
-Right arm, Left arm, Right leg, 
-Left leg, Nod your head, 
+Right arm, Left arm, Right leg,
+Left leg, Nod your head,
 Turn around
 
 ---
@@ -58,7 +58,7 @@ Father Abraham has many sons
 Has many sons has Father Abraham
 I am one of them and so are you
 So lets just praise the lord
-Right arm, Left arm, Right leg, 
-Left leg, Nod your head, 
+Right arm, Left arm, Right leg,
+Left leg, Nod your head,
 Turn around
 SIT DOWN!!

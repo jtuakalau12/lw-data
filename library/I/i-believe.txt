@@ -1,12 +1,4 @@
-I Believe
-
----
-
-Edit Master text styles
-Second level
-Third level
-Fourth level
-Fifth level
+I BELIEVE
 
 ---
 
@@ -24,7 +16,7 @@ I believe, I believe
 You are the God of miracles
 You are the God of wonders
 You are the God all powerful
-I believe, I believe, I believe, I believe, 
+I believe, I believe, I believe, I believe,
 I believe, I believe
 
 ---

@@ -38,7 +38,7 @@ library/
   zHIMI/himi-360.txt
 ```
 
-Folder names match the first letter of the title (`A`–`Z`). Titles starting with U or V go in `UV`. Hymns go in `zHIMI`.
+Folder names match the first letter of the title (`A`–`Y`, `UV` for U/V). Hymns go in `zHIMI`.
 
 ## What the volunteer does
 
@@ -71,7 +71,18 @@ Or, if you already saved the file in `library/`:
 node scripts/build-catalog.mjs
 ```
 
-6. Commit the new `.txt` file **and** the updated `songs/lyrics.json` (and `songs/catalog.json` if it changed). GitHub Pages publishes the chart. Installed phones may need a refresh if they still show the old list.
+6. From the repository root, clean and check the catalog, then rewrite the text files if cleaning changed anything:
+
+```bash
+python3 scripts/clean_songs.py
+node scripts/build-catalog.mjs --from-json
+node scripts/build-catalog.mjs
+python3 scripts/check_songs.py
+```
+
+`clean_songs.py` rewrites `songs/lyrics.json`: straight quotes, ALL CAPS titles, no PowerPoint leftovers, songs in the matching folder, and duplicate copies merged. `--from-json` writes those cleaned songs back into `library/`. `check_songs.py` must print `ok` before you commit.
+
+7. Commit the new `.txt` file **and** the updated `songs/lyrics.json` (and `songs/catalog.json` if it changed). GitHub Pages publishes the chart. Installed phones may need a refresh if they still show the old list.
 
 `node scripts/add-song.mjs --folder zHIMI himi.txt` puts a hymn in `zHIMI` even if the title does not start with `HIMI`.
 
