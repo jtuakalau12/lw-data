@@ -1,6 +1,6 @@
 # Presenter catalog
 
-The worship presenter (lyric-flow / presentation app) and the church Songs page both read one CORS-friendly JSON file. ministry_lw already fetches this path.
+The worship presenter (lyric-flow / presentation app) and the church Songs page both read one CORS-friendly JSON file. lw-website already fetches this path.
 
 ## URL to fetch
 
@@ -55,7 +55,7 @@ Do not fetch individual `library/*.txt` files from the presenter. Those are the 
 
 Unknown fields may appear later; ignore them.
 
-`schema` is additive. ministry_lw and this repo’s Songs page only read `folders`, `name`, `title`, and `slides`.
+`schema` is additive. lw-website and this repo’s Songs page only read `folders`, `name`, `title`, and `slides`.
 
 ## Mapping to lyric-flow / presentation-app songs
 
