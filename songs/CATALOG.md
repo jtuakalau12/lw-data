@@ -6,15 +6,15 @@ The worship presenter (lyric-flow / presentation app) and the church Songs page 
 
 Use GitHub Pages (JSON content type, `Access-Control-Allow-Origin: *`):
 
-https://jtuakalau12.github.io/taogint-song-lyrics/songs/lyrics.json
+https://jtuakalau12.github.io/lw-data/songs/lyrics.json
 
 Fallback (also CORS `*`):
 
-https://raw.githubusercontent.com/jtuakalau12/taogint-song-lyrics/main/songs/lyrics.json
+https://raw.githubusercontent.com/jtuakalau12/lw-data/main/songs/lyrics.json
 
 Discovery (counts and URLs only, not the songs):
 
-https://jtuakalau12.github.io/taogint-song-lyrics/songs/catalog.json
+https://jtuakalau12.github.io/lw-data/songs/catalog.json
 
 JSON Schema: [`catalog.schema.json`](catalog.schema.json)
 

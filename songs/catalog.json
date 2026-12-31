@@ -2,8 +2,8 @@
   "schema": "taogint.songs.v1",
   "title": "LIVING WATER TAOG SONGS",
   "catalog": "./lyrics.json",
-  "url": "https://jtuakalau12.github.io/taogint-song-lyrics/songs/lyrics.json",
-  "raw": "https://raw.githubusercontent.com/jtuakalau12/taogint-song-lyrics/main/songs/lyrics.json",
+  "url": "https://jtuakalau12.github.io/lw-data/songs/lyrics.json",
+  "raw": "https://raw.githubusercontent.com/jtuakalau12/lw-data/main/songs/lyrics.json",
   "folders": 23,
   "songs": 599
 }

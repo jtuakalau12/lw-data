@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jtuakalau12.github.io/taogint-song-lyrics/songs/catalog.schema.json",
+  "$id": "https://jtuakalau12.github.io/lw-data/songs/catalog.schema.json",
   "title": "taogint.songs.v1",
   "type": "object",
   "required": ["title", "folders"],

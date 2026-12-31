@@ -161,8 +161,8 @@ export function writeCatalogFiles(rootDir, catalog) {
     schema: catalog.schema,
     title: catalog.title,
     catalog: "./lyrics.json",
-    url: "https://jtuakalau12.github.io/taogint-song-lyrics/songs/lyrics.json",
-    raw: "https://raw.githubusercontent.com/jtuakalau12/taogint-song-lyrics/main/songs/lyrics.json",
+    url: "https://jtuakalau12.github.io/lw-data/songs/lyrics.json",
+    raw: "https://raw.githubusercontent.com/jtuakalau12/lw-data/main/songs/lyrics.json",
     folders: (catalog.folders || []).length,
     songs: countSongs(catalog),
   });

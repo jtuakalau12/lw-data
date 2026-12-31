@@ -1,4 +1,4 @@
-# taogint-song-lyrics
+# lw-data
 
 This repository is the **LIVING WATER TAOG SONGS** library: one text file per song, a generated JSON catalog, and a small static site for browsing it.
 
@@ -11,9 +11,9 @@ This repository is the **LIVING WATER TAOG SONGS** library: one text file per so
 
 | What | URL |
 | --- | --- |
-| Songs page | https://jtuakalau12.github.io/taogint-song-lyrics/songs/ |
-| Catalog (presenter should fetch this) | https://jtuakalau12.github.io/taogint-song-lyrics/songs/lyrics.json |
-| Catalog fallback | https://raw.githubusercontent.com/jtuakalau12/taogint-song-lyrics/main/songs/lyrics.json |
+| Songs page | https://jtuakalau12.github.io/lw-data/songs/ |
+| Catalog (presenter should fetch this) | https://jtuakalau12.github.io/lw-data/songs/lyrics.json |
+| Catalog fallback | https://raw.githubusercontent.com/jtuakalau12/lw-data/main/songs/lyrics.json |
 
 Both catalog URLs send `Access-Control-Allow-Origin: *`.
 
