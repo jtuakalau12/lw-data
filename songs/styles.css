@@ -669,6 +669,120 @@ nav a[aria-current="page"],
   background: white;
 }
 
+.songs-edit {
+  text-align: left;
+}
+
+.songs-edit h1,
+.songs-edit .songs-kicker,
+.songs-edit .songs-lead {
+  text-align: center;
+}
+
+.songs-edit-results {
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.songs-edit-results:empty {
+  display: none;
+}
+
+.songs-edit-results button {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  margin: 0 0 0.4rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #d7e2ef;
+  border-radius: 8px;
+  background: #fff;
+  color: #052258;
+  font: 700 1rem/1.3 system-ui, sans-serif;
+  text-align: left;
+  cursor: pointer;
+}
+
+.songs-edit-results small {
+  color: #18447c;
+  font-weight: 600;
+}
+
+.songs-edit-form {
+  display: grid;
+  gap: 0.85rem;
+  padding: 1rem 1.1rem 1.2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px #06245218;
+}
+
+.songs-edit-form label {
+  display: grid;
+  gap: 0.35rem;
+  font: 700 0.92rem/1.3 system-ui, sans-serif;
+  color: #052258;
+}
+
+.songs-edit-form input,
+.songs-edit-form textarea {
+  width: 100%;
+  border: 1px solid #9bb3d0;
+  border-radius: 8px;
+  padding: 0.7rem 0.85rem;
+  font: 500 1rem/1.4 system-ui, sans-serif;
+  color: #052258;
+  background: white;
+}
+
+.songs-edit-form textarea {
+  min-height: 16rem;
+  resize: vertical;
+}
+
+.songs-edit-file,
+.songs-edit-help,
+.songs-edit-status {
+  margin: 0;
+  font: 500 0.92rem/1.4 system-ui, sans-serif;
+  color: #18447c;
+}
+
+.songs-edit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: center;
+}
+
+.songs-edit-actions button,
+.songs-edit-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 8px;
+  font: 700 0.92rem/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.songs-edit-actions button[type="submit"] {
+  border: 0;
+  background: #052258;
+  color: #fff;
+  cursor: pointer;
+}
+
+.songs-edit-actions button[type="button"],
+.songs-edit-actions a {
+  border: 1px solid #9bb3d0;
+  background: #fff;
+  color: #052258;
+  cursor: pointer;
+}
+
 .songs-list a {
   display: flex;
   align-items: baseline;

@@ -2,6 +2,8 @@
 
 Each song is a **plain text file** in `library/<folder>/`. The volunteer does not edit `songs/lyrics.json` by hand.
 
+To change an existing song, open [`edit.html`](edit.html). Saving writes the library file. On `main`, the Catalog workflow rebuilds `songs/lyrics.json`.
+
 Inbound SMS is forwarded to **livingwatertaog@gmail.com**. Review it, then add a text file and rebuild the catalog.
 
 Do not put the inbound number, vendor logins, or allowlisted phone numbers in this repository. There is no public 04xx yet — do not invent one, and do not list a number on the Songs page.

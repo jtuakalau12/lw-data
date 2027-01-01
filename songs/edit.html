@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta
+      name="description"
+      content="Edit a LIVING WATER TAOG song in the lw-data library."
+    >
+    <title>Edit song | Living Water TAOG</title>
+    <meta name="theme-color" content="#052258">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="edit.js" defer></script>
+  </head>
+  <body class="songs-body">
+    <header class="site-top">
+      <nav aria-label="Library">
+        <a class="nav-logo-link" href="./">
+          <img class="nav-logo" src="logo.webp" width="36" height="36" alt="Living Water Church logo">
+        </a>
+        <a href="./">Songs</a>
+        <a href="edit.html" aria-current="page">Edit song</a>
+      </nav>
+    </header>
+    <main class="songs-main songs-edit">
+      <h1>Edit song</h1>
+      <p class="songs-kicker">LIVING WATER TAOG SONGS</p>
+      <p class="songs-lead">Save writes the library file in lw-data. The catalog rebuilds from that file, then the controller can sync.</p>
+      <label class="songs-search">
+        <span class="sr">Find a song</span>
+        <input type="search" data-search autocomplete="off" placeholder="Search a song or hymn">
+      </label>
+      <ul class="songs-edit-results" data-results></ul>
+      <form class="songs-edit-form" data-form>
+        <p class="songs-edit-file" data-file>New song</p>
+        <label>
+          Title
+          <input data-title type="text" autocomplete="off" required>
+        </label>
+        <label>
+          Lyrics
+          <textarea data-body rows="16" placeholder="First slide&#10;Second line&#10;&#10;Next slide"></textarea>
+        </label>
+        <p class="songs-edit-help">Title on the first line of the saved file. A blank line, or <code>---</code> on its own line, starts the next slide.</p>
+        <div class="songs-edit-actions">
+          <button type="submit" data-save>Save to lw-data</button>
+          <button type="button" data-new>New song</button>
+          <a data-github href="https://github.com/jtuakalau12/lw-data/tree/main/library">Open library on GitHub</a>
+        </div>
+        <label class="songs-edit-token">
+          GitHub token for lw-data
+          <input data-token type="password" autocomplete="off" placeholder="Fine-grained token with Contents write">
+        </label>
+        <p class="songs-edit-help">The token stays in this browser. Use a fine-grained token for <strong>jtuakalau12/lw-data</strong> with Contents: Read and write. Do not paste it into chat.</p>
+        <p class="songs-edit-status" data-status role="status"></p>
+      </form>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+name: Trigger lw-controller song sync
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - songs/lyrics.json
+  workflow_dispatch:
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch Sync TAOG songs on lw-controller
+        env:
+          GH_TOKEN: ${{ secrets.LWCHURCH_SYNC_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${GH_TOKEN}" ]; then
+            echo "LWCHURCH_SYNC_TOKEN is not set; skipping instant sync."
+            exit 0
+          fi
+          gh workflow run sync-taog-songs.yml --repo jtuakalau12/lw-controller
